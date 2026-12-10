@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+out/
+.vs/
+dist/
+*.tsbuildinfo
+coverage/
+backend/**/bin/
+backend/**/obj/
+backend/**/uploads/
+backend/**/App_Data/
+*.user
+*.suo
